@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance HUD",
+    "description": "Shows your DeepSeek balance in a floating HUD widget and refreshes it from api.deepseek.com with the DeepSeek key already stored in DSH. Click the pill for the topped-up and bonus amounts, today's estimated spend and links to Usage and Top up; gear opens the widget settings (refresh interval, warning threshold, currency, language). The widget remembers where you dragged it."
+  }
+}

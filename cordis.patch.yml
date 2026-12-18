@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-balance-hud
+      name: 'dsh-deepseek-balance-hud'
